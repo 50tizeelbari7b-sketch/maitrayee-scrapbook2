@@ -1,0 +1,1790 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For MAITRAYEE ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:radial-gradient(circle at top,#120609,#050505);
+
+font-family:'Cormorant Garamond',serif;
+
+color:white;
+
+overflow-y:auto;
+overflow-x:hidden;
+}
+
+.container{
+animation:fadeIn 1.5s ease;
+text-align:center;
+padding:25px;
+max-width:1100px;
+
+transform:translateY(0);
+
+background:rgba(255,255,255,.04);
+
+backdrop-filter:blur(8px);
+
+border:1px solid rgba(212,167,106,.15);
+
+border-radius:25px;
+
+box-shadow:0 0 30px rgba(212,167,106,.08);
+}
+
+h1{
+
+font-family:'Playfair Display',serif;
+
+letter-spacing:1px;
+
+font-size:3rem;
+
+color:#d4a76a;
+
+animation:pulseGlow 3s infinite alternate;
+
+}
+
+.songTitle{
+
+font-family:'Poppins',sans-serif;
+
+font-weight:600;
+
+letter-spacing:1px;
+
+color:#d4a76a;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes photoReveal{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(40px)
+scale(.9);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0)
+scale(1);
+
+}
+
+}
+
+.photoReveal{
+
+opacity:0;
+
+animation:
+photoReveal 1.2s ease forwards;
+
+box-shadow:
+0 0 30px rgba(212,167,106,.4);
+
+transition:.4s ease;
+
+}
+
+.photoReveal:hover{
+
+transform:scale(1.03);
+
+}
+
+button{
+
+font-family:'Poppins',sans-serif;
+
+font-weight:600;
+
+margin-top:30px;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:18px;
+
+cursor:pointer;
+
+background:#d4a76a;
+
+color:black;
+
+transition:.3s;
+
+box-shadow:
+0 0 10px rgba(212,167,106,.4);
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+box-shadow:
+0 0 20px rgba(212,167,106,.8),
+0 0 40px rgba(212,167,106,.5);
+
+}
+img{
+
+transition:.4s ease;
+
+}
+
+img:hover{
+
+transform:scale(1.03);
+
+}
+
+.particle{
+
+position:absolute;
+
+width:6px;
+
+height:6px;
+
+background:#d4a76a;
+
+border-radius:50%;
+
+opacity:1;
+
+box-shadow:
+0 0 10px #d4a76a,
+0 0 20px #d4a76a,
+0 0 40px #d4a76a;
+
+animation:float 12s linear infinite;
+
+}
+
+@keyframes float{
+
+from{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:.8;
+
+}
+
+80%{
+
+opacity:.8;
+
+}
+
+to{
+
+transform:translateY(-100px);
+
+opacity:0;
+
+}
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:28px;
+
+opacity:.6;
+
+text-shadow:
+0 0 10px #ff6b9d,
+0 0 20px #ff6b9d,
+0 0 40px #ff6b9d;
+
+animation:heartFloat 18s linear infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes heartFloat{
+
+from{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:.25;
+
+}
+
+80%{
+
+opacity:.25;
+
+}
+
+to{
+
+transform:translateY(-100px);
+
+opacity:0;
+
+}
+
+}
+
+.fadeScreen{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:black;
+
+opacity:0;
+
+pointer-events:none;
+
+transition:opacity 5s ease;
+
+z-index:9999;
+
+}
+
+.petal{
+
+position:absolute;
+
+font-size:22px;
+
+opacity:.85;
+
+pointer-events:none;
+
+animation:petalFall 15s linear infinite;
+
+}
+
+.sparkle{
+
+position:absolute;
+
+font-size:12px;
+
+color:white;
+
+opacity:.5;
+
+pointer-events:none;
+
+animation:sparkleFloat 10s linear infinite;
+
+}
+
+@keyframes sparkleFloat{
+
+from{
+
+transform:
+translateY(100vh)
+rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+opacity:.5;
+}
+
+80%{
+opacity:.5;
+}
+
+to{
+
+transform:
+translateY(-100px)
+rotate(180deg);
+
+opacity:0;
+
+}
+
+}
+
+
+@keyframes petalFall{
+
+from{
+
+transform:
+translate(-20px,-100px)
+rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+opacity:.7;
+}
+
+80%{
+opacity:.7;
+}
+
+to{
+
+transform:
+translate(60px,110vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes pulseGlow{
+
+from{
+
+text-shadow:
+0 0 10px #d4a76a,
+0 0 20px #d4a76a;
+
+}
+
+to{
+
+text-shadow:
+0 0 20px #d4a76a,
+0 0 40px #d4a76a,
+0 0 80px #d4a76a;
+
+}
+
+}
+
+.memoryCard{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(10px);
+
+border:1px solid rgba(212,167,106,.3);
+
+border-radius:25px;
+
+padding:25px;
+
+box-shadow:0 0 40px rgba(212,167,106,.15);
+
+}
+
+.fadeOut{
+opacity:0;
+transition:opacity .5s ease;
+}
+
+@media (max-width:768px){
+
+h1{
+
+font-size:2rem;
+
+}
+
+p{
+
+font-size:1rem;
+
+line-height:1.7;
+
+}
+
+button{
+
+font-size:16px;
+
+padding:12px 24px;
+
+}
+
+.container{
+
+padding:15px;
+
+max-width:95%;
+
+}
+
+img{
+
+width:90% !important;
+
+height:auto;
+
+}
+
+audio{
+
+width:95%;
+
+}
+
+.memoryCard{
+
+padding:15px;
+
+margin:10px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+<source src="bndi2/background.mp3" type="audio/mpeg">
+</audio>
+
+<div class="particle" style="left:10%;animation-delay:0s;"></div>
+
+<div class="particle" style="left:25%;animation-delay:2s;"></div>
+
+<div class="particle" style="left:40%;animation-delay:4s;"></div>
+
+<div class="particle" style="left:60%;animation-delay:1s;"></div>
+
+<div class="particle" style="left:75%;animation-delay:3s;"></div>
+
+<div class="particle" style="left:90%;animation-delay:5s;"></div>
+
+<div class="particle" style="left:5%;animation-delay:7s;"></div>
+
+<div class="particle" style="left:18%;animation-delay:9s;"></div>
+
+<div class="particle" style="left:33%;animation-delay:11s;"></div>
+
+<div class="particle" style="left:48%;animation-delay:13s;"></div>
+
+<div class="particle" style="left:67%;animation-delay:15s;"></div>
+
+<div class="particle" style="left:82%;animation-delay:17s;"></div>
+
+<div class="particle" style="left:95%;animation-delay:19s;"></div>
+
+<div class="heart" style="left:15%;animation-delay:0s;">❤️</div>
+
+<div class="heart" style="left:45%;animation-delay:8s;">❤️</div>
+
+<div class="heart" style="left:75%;animation-delay:15s;">❤️</div>
+
+<div class="heart" style="left:5%;animation-delay:3s;">❤️</div>
+
+<div class="heart" style="left:30%;animation-delay:12s;">❤️</div>
+
+<div class="heart" style="left:60%;animation-delay:6s;">❤️</div>
+
+<div class="heart" style="left:85%;animation-delay:18s;">❤️</div>
+
+<div class="petal" style="left:10%;animation-delay:0s;">🌹</div>
+
+<div class="petal" style="left:30%;animation-delay:4s;">🌹</div>
+
+<div class="petal" style="left:50%;animation-delay:8s;">🌹</div>
+
+<div class="petal" style="left:70%;animation-delay:12s;">🌹</div>
+
+<div class="petal" style="left:90%;animation-delay:16s;">🌹</div>
+
+<div class="sparkle" style="left:12%;animation-delay:0s;">✨</div>
+
+<div class="sparkle" style="left:35%;animation-delay:3s;">✨</div>
+
+<div class="sparkle" style="left:58%;animation-delay:6s;">✨</div>
+
+<div class="sparkle" style="left:82%;animation-delay:9s;">✨</div>
+
+<div id="fadeScreen" class="fadeScreen"></div>
+
+<div id="intro" class="container">
+
+<h1>For MAITRAYEE ❤️</h1>
+
+<p>A message from TIZEEL</p>
+
+<button onclick="startExperience()">
+Enter Experience ❤️
+</button>
+
+</div>
+
+<div id="loading" class="container" style="display:none;">
+
+<h1 id="typing"></h1>
+
+</div>
+
+<script>
+
+function changeScene(nextFunction){
+
+const loading = document.getElementById("loading");
+
+loading.classList.add("fadeOut");
+
+setTimeout(function(){
+
+loading.classList.remove("fadeOut");
+
+nextFunction();
+
+},500);
+
+}
+
+function startExperience(){
+
+document.getElementById("bgMusic").play();
+
+document.getElementById("intro").style.display="none";
+
+document.getElementById("loading").style.display="block";
+
+startLoadingSequence();
+
+}
+
+const messages=[
+
+"Loading laughter... ❤️",
+
+"Loading late-night conversations... ❤️",
+
+"Loading favorite memories... ❤️",
+
+"Loading things left unsaid... ❤️",
+
+"Loading my apology... ❤️"
+
+];
+
+let currentMessage=0;
+
+function startLoadingSequence(){
+
+if(currentMessage<messages.length){
+
+document.getElementById("typing").innerHTML=messages[currentMessage];
+
+currentMessage++;
+
+setTimeout(startLoadingSequence,2000);
+
+}else{
+
+document.getElementById("typing").innerHTML=
+
+'<button onclick="showApology()">Enter Experience ❤️</button>';
+
+}
+
+}
+
+function showApology(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>I Need You To Hear Me Out ❤️</h1>
+
+<p>
+
+Before anything else...
+
+I just want you to hear me out.
+
+<br><br>
+
+Not because I want to justify myself.
+
+<br><br>
+
+Not because I want to prove a point.
+
+<br><br>
+
+But because you deserve an apology that comes from my heart.
+
+<br><br>
+
+And not from my regrets or fears.
+
+</p>
+
+<button onclick="chapter2()">
+
+Continue ❤️
+
+</button>
+
+`;
+
+}
+
+function chapter2(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>Where I Was Wrong ❤️</h1>
+
+<p>
+
+Looking back now...
+
+I know I reacted in ways I shouldn't have.
+
+<br><br>
+
+I let my fears speak louder than my trust.
+
+<br><br>
+
+I let old experiences influence how I looked at new situations.
+
+<br><br>
+
+And for that...
+
+<br><br>
+
+I am genuinely sorry, MAITRAYEE.
+
+</p>
+
+<button onclick="chapter3()">
+
+Continue ❤️
+
+</button>
+
+`;
+
+}
+
+function chapter3(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>What Hurt Me Most ❤️</h1>
+
+<p>
+
+What hurt me most wasn't the argument.
+
+<br><br>
+
+It was the distance that followed.
+
+<br><br>
+
+Going from talking to you...
+
+<br><br>
+
+To not talking to you...
+
+<br><br>
+
+Just felt soo wrong every single time...
+
+</p>
+
+<button onclick="chapter4()">
+
+Continue ❤️
+
+</button>
+
+`;
+
+}
+
+function chapter4(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>What I Really Want ❤️</h1>
+
+<p>
+
+I don't want perfection.
+
+<br><br>
+
+I don't want a relationship where mistakes never happen.
+
+<br><br>
+
+I just want us.
+
+<br><br>
+
+The way we laugh.
+
+<br><br>
+
+The way we talk.
+
+<br><br>
+
+The way we annoy each other.
+
+<br><br>
+
+Because if there is one thing I know...
+
+<br><br>
+
+It's that I never wanted to lose you.
+
+<br><br>
+
+Its just that sometimes people or life hurts you in so many ways.
+
+<br><br>
+
+That I left so many things in the past and refused to move on.
+
+<br><br>
+
+But after meeting you there's one thing I can say for sure.
+
+<br><br>
+
+"MAYBE JUST MAYBE THE THINGS I LEFT LONG AGO MAY BE WORTH BRINGING BACK"
+
+<br><br>
+
+Because to me loving someone truly can never be done "HALF-HEARTEDLY".
+
+</p>
+
+<button onclick="startMemories()">
+
+Let's Revisit Our Memories ❤️
+
+</button>
+
+`;
+
+}
+
+function startMemories(){
+
+document.getElementById("bgMusic").pause();
+
+document.getElementById("loading").innerHTML=`
+
+<div class="memoryCard">
+
+<h1>"MERI DARLINGGG❤️"</h1>
+
+<p>18 April 2026</p>
+
+<img
+class="photoReveal"
+src="memory1.jpeg"
+style="
+width:500px;
+max-width:90%;
+border-radius:20px;
+margin-top:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+
+<br><br>
+
+<img
+src="darling-cover.jpg"
+style="
+width:220px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 0 20px rgba(212,167,106,.4);
+">
+
+<p class="songTitle" style="margin-top:10px;">
+🎵 Darling
+</p>
+
+<br>
+
+<audio controls autoplay>
+<source src="darling.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:30px;">
+
+"CUTU CHOTU SI PYARI SI MERI DARLINGGGG"..
+
+<br><br>
+
+This picture makes me realise the fact that how a person can be soo cute.
+
+<br><br>
+
+A pic that tells you how a person "ages like fine wine".
+
+<br><br>
+
+I literally would sell my soul to see you smile like this.
+
+<br><br>
+
+I wanna be the reason that you smile like this.
+
+<br><br>
+
+Maybe you may not have anyone that could have succeeded in doing so...
+
+<br><br>
+
+But I am gonna try my hardest.
+
+❤️
+
+</p>
+
+</div>
+
+<div class="memoryCard">
+
+<button onclick="changeScene(memory2)">
+Continue ❤️
+</button>
+
+</div>
+`;
+
+}
+function memory2(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>"You In Red ❤️"</h1>
+<div class="memoryCard">
+<img
+class="photoReveal"
+src="memory2.jpeg"
+style="
+width:500px;
+max-width:90%;
+border-radius:20px;
+margin-top:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+<br><br>
+
+<img
+src="lal-chunariya-cover.jpg"
+style="
+width:220px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 0 20px rgba(212,167,106,.4);
+">
+
+<p class="songTitle" style="margin-top:10px;">
+
+🎵 Lal Chunariya
+
+</p>
+<br>
+
+<audio controls autoplay>
+<source src="lal-chunariya.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:30px;">
+
+The colour red looks so good on you.
+
+<br><br>
+
+Haayeee Re teri "LAL CHUNARIYA"..
+
+<br><br>
+
+Pehen ke lagdi tum kamaal-Ohh tera kya kehena..
+
+<br><br>
+
+Haye re teri lal chunariya OUdd na jaye zara samhaal..
+
+<br><br>
+
+MAAN MERA KEHENA ;)..
+
+<br><br>
+
+I can't even fathom your smile, your style...
+
+<br><br>
+
+Everything about you just pulls me in closer every single time.
+
+<br><br>
+
+And honestly...
+
+<br><br>
+
+I'm completely okay with that.
+
+❤️
+
+</p>
+
+</div>
+
+<div class="memoryCard">
+
+<button onclick="changeScene(memory3)">
+Continue ❤️
+</button>
+
+</div>
+`;
+
+}
+function memory3(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>"MY WALLPAPER FOR ENTERNITY❤️"</h1>
+<div class="memoryCard">
+<img
+class="photoReveal"
+src="memory3.jpeg"
+style="
+width:500px;
+max-width:90%;
+border-radius:20px;
+margin-top:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+
+<br>
+
+<br><br>
+
+<img
+src="dilli-wali-gf-cover.jpg"
+style="
+width:220px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 0 20px rgba(212,167,106,.4);
+">
+
+<p class="songTitle" style="margin-top:10px;">
+
+🎵 Dilli Wali Girlfriend
+
+</p>
+
+<audio controls autoplay>
+<source src="dilli-wali-gf.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:30px;">
+
+How can I forget this picture?
+
+<br><br>
+
+It's literally my wallpaper.
+
+<br><br>
+
+Sirf ek hi chori manzur hai mujhe "jo hai mere dil ki"
+
+<br><br>
+
+Mtlab APP hi toh ho..
+
+<br><br>
+
+"MERI DILLI WALI GIRLFRIEND"..
+
+<br><br>
+
+Every time I look at it...
+
+<br><br>
+
+It feels like a scene from Yeh Jawaani Hai Deewani.
+
+❤️
+<br><br>
+
+Kyunki apki JAWANI merko DEEWANA KAR RAHI HAI..
+
+</p>
+
+</div>
+
+<div class="memoryCard">
+
+<button onclick="changeScene(memory4)">
+Continue ❤️
+</button>
+
+</div>
+`;
+}
+
+function memory4(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>"SIRF EK LaFZ--HAYE OYEE❤️"</h1>
+
+<div class="memoryCard">
+
+<div style="
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:20px;
+">
+
+<img
+class="photoReveal"
+src="memory4.jpeg"
+style="
+width:300px;
+max-width:90%;
+border-radius:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+
+<img
+class="photoReveal"
+src="memory4_2.jpeg"
+style="
+animation-delay:.4s;
+width:300px;
+max-width:90%;
+border-radius:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+
+</div>
+
+<br><br>
+
+<img
+src="haye-oye-cover.jpg"
+style="
+width:220px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(212,167,106,.4);
+">
+
+<p class="songTitle" style="margin-top:10px;">
+
+🎵 Haye Oye
+
+</p>
+
+<audio controls autoplay>
+<source src="haaye-oye.mp3" type="audio/mpeg">
+</audio>
+
+<p style="
+margin-top:30px;
+line-height:1.8;
+">
+
+Dil tere aage piche nede gede marda fira...
+
+<br><br>
+
+Kamlae hai kyu — teri akhaan utte harda reya ni kudiye...
+
+<br><br>
+
+Watching these pictures literally makes me think...
+
+<br><br>
+
+Haye oye...
+
+<br><br>
+
+Kitni sohni ho ji aap.
+
+❤️
+
+</p>
+
+</div>
+
+<div class="memoryCard">
+
+<button onclick="changeScene(memory5)">
+Continue ❤️
+</button>
+
+</div>
+
+`;
+}
+
+function memory5(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>"The One That Brought Me Back ❤️"</h1>
+<div class="memoryCard">
+<img
+class="photoReveal"
+src="memory5.jpeg"
+style="
+width:500px;
+max-width:90%;
+border-radius:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+
+<br><br>
+
+<img
+src="lae-dooba-cover.jpg"
+style="
+width:220px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 0 20px rgba(212,167,106,.4);
+">
+
+<p class="songTitle" style="margin-top:10px;">
+
+🎵 Lae Dooba
+
+</p>
+<audio controls autoplay>
+<source src="lae-dooba.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:30px;">
+
+When we were'nt talking i was so damn depressed.
+
+<br><br>
+
+I felt so down and beat up.
+
+<br><br>
+
+"BUT WHEN OUR CONVO KICKSTARTED AGAIN".
+
+<br><br>
+
+This picture brought me back to my senses.
+
+<br><br>
+
+When we were'nt talking to each other..
+
+<br><br>
+
+I felt so sad that I did'nt even tryyy...
+
+<br><br>
+
+How could I leave someone I liked this much?
+
+<br><br>
+
+Lekin haan abhi sochta hu toh ek hi thought ata hai ki..
+
+<br><br>
+
+"MENUU ISHQ TERA LAEE DOOBAAA"..
+
+<br><br>
+
+How could I give up?
+
+❤️
+
+</p>
+
+</div>
+
+<div class="memoryCard">
+
+<button onclick="changeScene(memory6)">
+Continue ❤️
+</button>
+
+</div>
+`;
+}
+function memory6(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>"TITLIYA BAHAR ARI H-Butterflies ❤️"</h1>
+<div class="memoryCard">
+<img
+class="photoReveal"
+src="memory6.jpeg"
+style="
+width:500px;
+max-width:90%;
+border-radius:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+
+<br><br>
+
+<img
+src="ishq-de-fanniyar-cover.jpg"
+style="
+width:220px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 0 20px rgba(212,167,106,.4);
+">
+
+<p class="songTitle" style="margin-top:10px;">
+
+🎵 Ishq De Fanniyar
+
+</p>
+<audio controls autoplay>
+<source src="ishq-de-fanniyar.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:30px;">
+
+I personally feel that "ISHQ DE FANNIYAAR"..
+
+<br><br>
+
+Is a song which has only cultivated love in its entirety..
+
+<br><br>
+
+And to be honest my brain just recalls your face..
+
+<br><br>
+
+Each and every time I listen to this song..
+
+<br><br>
+
+Looking at this picture gives me those butterflies.
+
+<br><br>
+
+Every single time.
+
+❤️
+<br><br>
+
+SAU SAU AWAZIEN MARI AKHIYAN.
+
+<br><br>
+
+USSE NEECHE CHAT SE UTARE AKHYIAN.
+
+<br><br>
+
+DAR LAGDA NA HOJAYE YAARI.
+
+<br><br>
+
+MERE "ISHQ DE FANNIYAR"
+
+</p>
+
+</div>
+
+<div class="memoryCard">
+
+<button onclick="changeScene(memory7)">
+Continue ❤️
+</button>
+
+</div>
+`;
+
+}
+function memory7(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>"Sirf Mere Liye ❤️"</h1>
+<div class="memoryCard">
+<img
+class="photoReveal"
+src="memory7.jpeg"
+style="
+width:500px;
+max-width:90%;
+border-radius:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+
+<br><br>
+
+<img
+src="jab-tak-cover.jpg"
+style="
+width:220px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 0 20px rgba(212,167,106,.4);
+">
+
+<p class="songTitle" style="margin-top:10px;">
+
+🎵 Jab Tak
+
+</p>
+<audio controls autoplay>
+<source src="jab-tak.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:30px;">
+
+I feel "JAB TAK" hum kutch kar na le..
+
+<br><br>
+
+The lyrics for this song suits you soo damn "Perfectly"..
+
+<br><br>
+
+LIKE,LIKE EVEN MORE THAN ITS SUPPOSSED TO.
+
+<br><br>
+
+JAISEE.
+
+<br><br>
+
+Tum aa gaye baazuon mein mere...
+
+<br><br>
+
+Sau savere liye.
+
+<br><br>
+
+HAAN BADALON SE UTARA GAYA-TUMKO MERE LIYE.
+
+<br><br>
+
+MERE LIYEEEE.
+
+<br><br>
+
+SIRF MERE LIYEEE.
+
+❤️
+
+</p>
+
+</div>
+
+<div class="memoryCard">
+
+<button onclick="changeScene(memory8)">
+Continue ❤️
+</button>
+
+</div>
+`;
+}
+function memory8(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>"My Favourite Picture ❤️"</h1>
+<div class="memoryCard">
+<img
+class="photoReveal"
+src="memory8.jpeg"
+style="
+width:500px;
+max-width:90%;
+border-radius:20px;
+box-shadow:0 0 30px rgba(212,167,106,.4);
+">
+
+<br><br>
+
+<img
+src="teri-jhuki-nazar-cover.jpg"
+style="
+width:220px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 0 20px rgba(212,167,106,.4);
+">
+
+<p class="songTitle" style="margin-top:10px;">
+
+🎵 Teri Jhuki Nazar
+
+</p>
+<audio controls autoplay>
+<source src="teri-jhuki-nazar.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:30px;">
+
+I genuinely don't have enough words to describe how much I love this picture.
+
+<br><br>
+
+To this date i still think it was clicked just so it could be used to trap me :)..
+
+<br><br>
+
+Everything about it is perfect.
+
+<br><br>
+
+The flowers.
+
+<br><br>
+
+The colours.
+
+<br><br>
+
+The smile.
+
+<br><br>
+
+The person.
+
+<br><br>
+
+Everything.
+
+❤️
+<br><br>
+
+The song goes sooo well with this PIC ;)..
+
+<br><br>
+
+"❤️ TERI JHUKI NAZAR ❤️"
+
+<br><br>
+
+I Feel ki mai sirf apki inhi nazron ke samne Jhukne ke Kabil hu.
+
+<br><br>
+
+SIrf AUR SIRF APKI JHUKI NAZAR..
+
+</p>
+
+</div>
+
+<div class="memoryCard">
+
+<button onclick="finale()">
+Final Message ❤️
+</button>
+
+</div>
+`;
+
+
+
+}
+function finale(){
+
+document.getElementById("bgMusic").play();
+
+document.getElementById("loading").innerHTML=`
+
+<h1>Thank You For Reading My Heart ❤️</h1>
+
+<p style="
+max-width:800px;
+margin:auto;
+line-height:2;
+">
+
+Maybe this changes nothing.
+
+<br><br>
+
+Maybe this changes everything.
+
+<br><br>
+
+I honestly don't know.
+
+<br><br>
+
+What I do know...
+
+<br><br>
+
+Is that every memory you just saw mattered to me.
+
+<br><br>
+
+Every song.
+
+<br><br>
+
+Every picture.
+
+<br><br>
+
+Every conversation.
+
+<br><br>
+
+Every moment.
+
+<br><br>
+
+And most importantly...
+
+<br><br>
+
+You mattered to me.
+
+<br><br><br>
+
+Thank you for being part of my story.
+
+<br><br>
+
+— TIZEEL ❤️
+
+</p>
+
+<button onclick="credits()">
+One Last Thing ❤️
+</button>
+
+`;
+
+}
+
+function credits(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>18 April 2026 ❤️</h1>
+
+<p style="
+max-width:800px;
+margin:auto;
+line-height:2;
+">
+
+The day this story began.
+
+<br><br>
+
+And regardless of what happens next...
+
+<br><br>
+
+I'll always be grateful for it.
+
+<br><br><br>
+
+The End 🌹
+
+</p>
+
+<br><br>
+
+<button onclick="secretMessage()">
+❤️ One Last Secret ❤️
+</button>
+
+`;
+
+}
+
+function secretMessage(){
+
+document.getElementById("loading").innerHTML=`
+
+<h1>One Last Truth ❤️</h1>
+
+<p style="
+max-width:800px;
+margin:auto;
+line-height:2;
+">
+
+No matter what happens next...
+
+<br><br>
+
+No matter where life takes us...
+
+<br><br>
+
+No matter what tomorrow looks like...
+
+<br><br>
+
+I'm genuinely grateful that I got to know you.
+
+<br><br>
+
+You made my world brighter.
+
+<br><br>
+
+And that will always mean something to me.
+
+❤️
+
+<br><br>
+
+And before this scrapbook ends...
+
+<br><br>
+
+There is only one thing left I want to ask.
+
+<br><br>
+
+Please answer honestly.
+
+<br><br>
+
+"YOU WON'T LEAVE ME LIKE OTHERS,RIGHT?
+
+<br><br>
+
+"CHOR KE TOH NHI JAOGE NA"..
+
+<br><br>
+
+You won't just disappear one day?
+
+<br><br>
+
+Because if I'm being honest...
+
+<br><br>
+
+Losing you is something I never wanted.
+
+<br><br>
+
+And never will.
+
+❤️
+
+</p>
+
+`;
+
+setTimeout(function(){
+
+document.getElementById("fadeScreen").style.opacity="1";
+
+},24000);
+
+}
+
+</script>
+
+</body>
+</html>
